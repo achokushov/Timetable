@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:34:55+00:00",
+ "updated": "2026-12-22T20:31:58+00:00",
  "warnings": [],
  "days": [
   "Monday",
@@ -156,7 +156,7 @@
   "Deniz Karybaeva": "0.3 0.4 0.5 0.8 0.9 1.2 1.3 1.4 1.5 1.7 1.9 2.0 2.3 2.5 2.6 2.7 2.8 2.9 3.2 3.3 3.4 3.6 3.7 3.8 3.9 4.3 4.4 4.7 4.9",
   "Diana Kasymova": "0.3 0.4 1.8 1.9 2.2 2.3 2.4 2.6 2.7 2.8 3.3 3.5 3.6 3.7 3.8 4.4 4.5 4.7",
   "Eliza Saidalieva": "0.0 0.1 0.2 0.4 0.7 1.0 1.1 1.2 1.4 1.7 2.0 2.1 2.4 2.5 2.7 3.0 3.1 3.3 3.5 3.7 3.9 4.0 4.1 4.2 4.3 4.5 4.7 4.8",
-  "Ellis Goldney Sidley": "0.2 0.3 0.6 0.7 0.8 1.0 1.1 1.2 1.6 1.8 1.9 2.0 2.1 2.2 2.7 2.8 2.9 3.0 3.1 3.2 3.6 3.7 3.8 4.0 4.1 4.2 4.4 4.6",
+  "Ellis Goldney Sidley": "0.2 0.8 1.0 1.1 1.6 1.8 1.9 2.1 2.2 2.9 3.1 3.6 4.0 4.1 4.4",
   "Elvira Tonueva": "0.2 0.3 0.8 1.2 1.4 1.6 1.7 2.0 2.1 2.2 2.3 2.8 3.2 3.4 3.7 3.9 4.2 4.6 4.7 4.8",
   "Erkeaiym Karypbekova": "0.0 0.1 0.2 0.3 0.4 0.8 1.0 1.1 1.2 1.7 1.8 2.1 2.2 2.3 2.8 3.0 3.1 3.2 3.3 3.4 3.8 3.9 4.0 4.1 4.2 4.4 4.7 4.8",
   "Erkeaiym Zhekshenalieva": "0.2 0.3 0.6 0.8 1.0 1.1 1.2 1.6 1.7 2.1 2.2 2.5 2.6 2.9 3.3 3.6 3.7 3.8 3.9 4.6 4.8",
@@ -218,34 +218,6 @@
   "Zharkynai Ilebaeva": "0.0 0.1 0.3 0.4 0.5 0.7 0.8 0.9 1.0 1.1 1.3 1.4 2.0 2.1 2.3 2.4 2.7 2.8 3.0 3.1 3.2 3.4 3.8 3.9 4.0 4.1 4.3 4.4 4.8"
  },
  "changes": [
-  {
-   "at": "2026-11-03T11:27:03+00:00",
-   "total": 3,
-   "structure": false,
-   "items": [
-    [
-     "room",
-     "CAC1",
-     "Thursday",
-     "1st | 08:00-08:45",
-     "busy"
-    ],
-    [
-     "room",
-     "CAC1",
-     "Thursday",
-     "2nd | 08:45-09:30",
-     "busy"
-    ],
-    [
-     "teacher",
-     "Rahul Baldota",
-     "Thursday",
-     "1st | 08:00-08:45",
-     "busy"
-    ]
-   ]
-  },
   {
    "at": "2026-11-05T10:30:54+00:00",
    "total": 23,
@@ -1719,6 +1691,104 @@
      "Staff",
      "Friday",
      "8th | 13:40-14:25",
+     "free"
+    ]
+   ]
+  },
+  {
+   "at": "2026-12-22T20:31:58+00:00",
+   "total": 13,
+   "structure": false,
+   "items": [
+    [
+     "teacher",
+     "Ellis Goldney Sidley",
+     "Monday",
+     "4th | 10:35-11:20",
+     "free"
+    ],
+    [
+     "teacher",
+     "Ellis Goldney Sidley",
+     "Monday",
+     "7th (Lunch Break) | 12:50-13:35",
+     "free"
+    ],
+    [
+     "teacher",
+     "Ellis Goldney Sidley",
+     "Monday",
+     "8th | 13:40-14:25",
+     "free"
+    ],
+    [
+     "teacher",
+     "Ellis Goldney Sidley",
+     "Tuesday",
+     "3rd | 09:45-10:30",
+     "free"
+    ],
+    [
+     "teacher",
+     "Ellis Goldney Sidley",
+     "Wednesday",
+     "1st | 08:00-08:45",
+     "free"
+    ],
+    [
+     "teacher",
+     "Ellis Goldney Sidley",
+     "Wednesday",
+     "8th | 13:40-14:25",
+     "free"
+    ],
+    [
+     "teacher",
+     "Ellis Goldney Sidley",
+     "Wednesday",
+     "9th | 14:30-15:15",
+     "free"
+    ],
+    [
+     "teacher",
+     "Ellis Goldney Sidley",
+     "Thursday",
+     "1st | 08:00-08:45",
+     "free"
+    ],
+    [
+     "teacher",
+     "Ellis Goldney Sidley",
+     "Thursday",
+     "3rd | 09:45-10:30",
+     "free"
+    ],
+    [
+     "teacher",
+     "Ellis Goldney Sidley",
+     "Thursday",
+     "8th | 13:40-14:25",
+     "free"
+    ],
+    [
+     "teacher",
+     "Ellis Goldney Sidley",
+     "Thursday",
+     "9th | 14:30-15:15",
+     "free"
+    ],
+    [
+     "teacher",
+     "Ellis Goldney Sidley",
+     "Friday",
+     "3rd | 09:45-10:30",
+     "free"
+    ],
+    [
+     "teacher",
+     "Ellis Goldney Sidley",
+     "Friday",
+     "7th (Lunch Break) | 12:50-13:35",
      "free"
     ]
    ]
