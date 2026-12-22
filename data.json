@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:19:19+00:00",
+ "updated": "2026-12-22T06:34:55+00:00",
  "warnings": [],
  "days": [
   "Monday",
@@ -113,7 +113,7 @@
   "Preschool 1": "0.2 1.2 2.2 3.2 4.3",
   "Preschool 2": "0.3 1.2 2.3 3.2 4.2",
   "Preschool 3": "0.3 1.2 2.2 3.2 3.3 4.2",
-  "Staff": "0.0 0.2 0.3 0.4 0.5 0.6 0.7 1.0 1.1 1.2 1.5 1.6 1.7 1.8 1.9 2.0 2.1 2.2 2.3 2.4 2.5 2.6 2.7 2.8 2.9 3.0 3.2 3.4 3.5 3.6 3.7 3.8 3.9 4.0 4.1 4.2 4.4 4.6 4.7 4.8"
+  "Staff": "0.0 0.2 0.3 0.4 0.5 1.0 1.1 1.2 1.5 1.7 1.9 2.0 2.1 2.2 2.3 2.5 2.6 2.7 2.9 3.0 3.1 3.4 3.5 3.6 3.7 3.8 3.9 4.0 4.1 4.4 4.6 4.8"
  },
  "teachers": {
   "Abegail Delos Reyes": "0.0 0.1 0.2 0.7 0.8 1.0 1.1 1.2 1.4 1.7 1.8 2.0 2.1 2.2 2.3 2.8 3.0 3.1 3.2 3.7 3.8 3.9 4.0 4.1 4.2 4.3 4.6 4.7 4.8",
@@ -148,7 +148,7 @@
   "Burak Savaş": "1.2 1.3 1.4 1.5 1.7 1.8 2.7 2.8 2.9 3.3 3.4 3.5 3.7 3.8 3.9",
   "Christian Ycasas": "0.3 1.8 1.9 2.0 2.1 2.2 2.3 2.4 2.8 2.9 3.0 3.1 3.2 3.4 3.6 3.7 3.8 4.0 4.1 4.6 4.7",
   "Christine Ricardo": "0.0 0.1 0.3 0.4 1.0 1.1 1.2 1.4 1.5 1.8 2.0 2.1 2.2 2.4 2.5 2.7 3.0 3.1 3.2 3.5 3.8 3.9 4.0 4.1 4.3 4.5 4.7 4.8",
-  "Claire Berger": "0.2 0.3 0.4 0.6 0.7 1.0 1.1 1.2 1.6 1.7 1.8 2.0 2.1 2.3 2.4 2.6 2.7 2.8 3.2 3.4 3.6 3.7 3.8 4.1 4.2 4.7",
+  "Claire Berger": "0.2 0.3 1.0 1.1 1.2 1.6 1.8 2.0 2.1 2.6 2.8 3.0 3.1 3.4 4.4",
   "Claudette Colinares": "0.0 0.1 0.2 0.5 0.7 0.8 1.0 1.1 1.2 1.4 1.5 1.8 2.0 2.1 2.2 2.4 2.8 3.0 3.1 3.2 3.5 3.8 3.9 4.0 4.1 4.2 4.4 4.5 4.8",
   "Colin Mackay": "0.2 1.1 1.2 1.4 1.6 1.7 1.8 1.9 2.7 2.8 3.0 3.1 3.2 3.3 3.4 3.8 4.0 4.1 4.2 4.3",
   "Datkaiym Uralieva": "0.0 0.1 0.2 0.3 0.4 0.8 1.0 1.1 1.2 1.3 1.4 1.8 2.0 2.1 2.2 2.7 2.8 3.0 3.1 3.2 3.4 3.7 3.8 3.9 4.0 4.1 4.2 4.6 4.8",
@@ -196,7 +196,7 @@
   "Nazgul Sultakeeva": "0.0 0.1 0.2 0.3 0.4 0.6 0.8 1.0 1.1 1.6 1.7 2.0 2.1 2.2 2.6 2.9 3.1 3.2 3.4 3.6 3.7 3.8 3.9 4.0 4.2 4.3",
   "Nazira Abakirova": "0.0 0.1 0.6 0.7 0.8 1.0 1.1 1.3 1.4 1.6 1.7 1.9 2.0 2.1 2.2 2.3 2.4 3.0 3.1 3.2 3.3 3.4 3.6 4.0 4.2 4.3 4.4 4.7 4.8",
   "Nazira Verger": "0.2 0.4 0.5 1.1 1.2 1.3 2.3 2.6 3.4 3.6 3.9 4.4 4.7",
-  "Nestan Zholochieva": "0.2 0.3 0.4 0.6 0.7 1.0 1.1 1.2 1.6 1.7 1.8 2.0 2.1 2.3 2.4 2.7 2.8 2.9 3.2 3.6 3.7 3.8 4.1 4.2 4.7",
+  "Nestan Zholochieva": "0.2 0.3 1.2 2.9 3.0 3.1 4.4",
   "Niiru Singh": "0.0 0.1 0.2 0.3 0.7 0.8 1.0 1.1 1.2 1.7 1.8 2.0 2.1 2.2 2.4 2.8 3.0 3.1 3.2 3.3 3.7 3.8 3.9 4.0 4.1 4.2 4.3 4.5 4.8",
   "Nurbek Chagataev": "0.4 0.9 1.8 2.1 2.8 3.8",
   "Nurzhamal Alymova": "0.2 0.3 0.4 0.6 0.8 1.0 1.1 1.2 1.6 1.7 2.1 2.2 2.3 2.5 2.6 2.9 3.3 3.6 3.7 3.8 4.6 4.7 4.8",
@@ -218,90 +218,6 @@
   "Zharkynai Ilebaeva": "0.0 0.1 0.3 0.4 0.5 0.7 0.8 0.9 1.0 1.1 1.3 1.4 2.0 2.1 2.3 2.4 2.7 2.8 3.0 3.1 3.2 3.4 3.8 3.9 4.0 4.1 4.3 4.4 4.8"
  },
  "changes": [
-  {
-   "at": "2026-11-03T04:55:23+00:00",
-   "total": 11,
-   "structure": false,
-   "items": [
-    [
-     "room",
-     "CAC5",
-     "Wednesday",
-     "3rd | 09:45-10:30",
-     "free"
-    ],
-    [
-     "room",
-     "E-Centre 1",
-     "Friday",
-     "7th (Lunch Break) | 12:50-13:35",
-     "free"
-    ],
-    [
-     "room",
-     "E-Centre 5",
-     "Thursday",
-     "4th | 10:35-11:20",
-     "free"
-    ],
-    [
-     "room",
-     "E-Centre 5",
-     "Thursday",
-     "5th | 11:20-12:05",
-     "free"
-    ],
-    [
-     "room",
-     "E-Centre 5",
-     "Friday",
-     "9th | 14:30-15:15",
-     "free"
-    ],
-    [
-     "teacher",
-     "Claire Berger",
-     "Wednesday",
-     "3rd | 09:45-10:30",
-     "free"
-    ],
-    [
-     "teacher",
-     "Claire Berger",
-     "Thursday",
-     "4th | 10:35-11:20",
-     "free"
-    ],
-    [
-     "teacher",
-     "Claire Berger",
-     "Friday",
-     "7th (Lunch Break) | 12:50-13:35",
-     "free"
-    ],
-    [
-     "teacher",
-     "Claire Berger",
-     "Friday",
-     "9th | 14:30-15:15",
-     "free"
-    ],
-    [
-     "teacher",
-     "Nestan Zholochieva",
-     "",
-     "",
-     "new"
-    ],
-    [
-     "class",
-     "Staff",
-     "Thursday",
-     "4th | 10:35-11:20",
-     "free"
-    ]
-   ]
-  },
   {
    "at": "2026-11-03T11:27:03+00:00",
    "total": 3,
@@ -1274,6 +1190,538 @@
      "busy"
     ]
    ]
+  },
+  {
+   "at": "2026-12-22T06:34:55+00:00",
+   "total": 75,
+   "structure": false,
+   "items": [
+    [
+     "room",
+     "E-Centre 1",
+     "Wednesday",
+     "5th | 11:20-12:05",
+     "free"
+    ],
+    [
+     "room",
+     "E-Centre 10",
+     "Monday",
+     "7th (Lunch Break) | 12:50-13:35",
+     "free"
+    ],
+    [
+     "room",
+     "E-Centre 10",
+     "Monday",
+     "8th | 13:40-14:25",
+     "free"
+    ],
+    [
+     "room",
+     "E-Centre 10",
+     "Thursday",
+     "8th | 13:40-14:25",
+     "free"
+    ],
+    [
+     "room",
+     "E-Centre 10",
+     "Thursday",
+     "9th | 14:30-15:15",
+     "free"
+    ],
+    [
+     "room",
+     "E-Centre 10",
+     "Friday",
+     "2nd | 08:45-09:30",
+     "free"
+    ],
+    [
+     "room",
+     "E-Centre 5",
+     "Monday",
+     "5th | 11:20-12:05",
+     "free"
+    ],
+    [
+     "room",
+     "E-Centre 5",
+     "Tuesday",
+     "1st | 08:00-08:45",
+     "free"
+    ],
+    [
+     "room",
+     "E-Centre 5",
+     "Tuesday",
+     "2nd | 08:45-09:30",
+     "free"
+    ],
+    [
+     "room",
+     "E-Centre 5",
+     "Tuesday",
+     "7th (Lunch Break) | 12:50-13:35",
+     "free"
+    ],
+    [
+     "room",
+     "E-Centre 5",
+     "Tuesday",
+     "8th | 13:40-14:25",
+     "free"
+    ],
+    [
+     "room",
+     "E-Centre 5",
+     "Tuesday",
+     "9th | 14:30-15:15",
+     "free"
+    ],
+    [
+     "room",
+     "E-Centre 5",
+     "Wednesday",
+     "1st | 08:00-08:45",
+     "free"
+    ],
+    [
+     "room",
+     "E-Centre 5",
+     "Wednesday",
+     "2nd | 08:45-09:30",
+     "free"
+    ],
+    [
+     "room",
+     "E-Centre 5",
+     "Wednesday",
+     "4th | 10:35-11:20",
+     "free"
+    ],
+    [
+     "room",
+     "E-Centre 5",
+     "Wednesday",
+     "8th | 13:40-14:25",
+     "free"
+    ],
+    [
+     "room",
+     "E-Centre 5",
+     "Wednesday",
+     "9th | 14:30-15:15",
+     "free"
+    ],
+    [
+     "room",
+     "E-Centre 7",
+     "Friday",
+     "5th | 11:20-12:05",
+     "busy"
+    ],
+    [
+     "room",
+     "E-Centre 7",
+     "Thursday",
+     "7th (Lunch Break) | 12:50-13:35",
+     "free"
+    ],
+    [
+     "room",
+     "E-Centre Terrace 1",
+     "Thursday",
+     "1st | 08:00-08:45",
+     "busy"
+    ],
+    [
+     "room",
+     "E-Centre Terrace 1",
+     "Thursday",
+     "2nd | 08:45-09:30",
+     "busy"
+    ],
+    [
+     "room",
+     "ICT Room",
+     "Friday",
+     "8th | 13:40-14:25",
+     "free"
+    ],
+    [
+     "room",
+     "S1",
+     "Friday",
+     "3rd | 09:45-10:30",
+     "free"
+    ],
+    [
+     "room",
+     "T5",
+     "Thursday",
+     "3rd | 09:45-10:30",
+     "free"
+    ],
+    [
+     "teacher",
+     "Claire Berger",
+     "Thursday",
+     "1st | 08:00-08:45",
+     "busy"
+    ],
+    [
+     "teacher",
+     "Claire Berger",
+     "Thursday",
+     "2nd | 08:45-09:30",
+     "busy"
+    ],
+    [
+     "teacher",
+     "Claire Berger",
+     "Friday",
+     "5th | 11:20-12:05",
+     "busy"
+    ],
+    [
+     "teacher",
+     "Claire Berger",
+     "Monday",
+     "5th | 11:20-12:05",
+     "free"
+    ],
+    [
+     "teacher",
+     "Claire Berger",
+     "Monday",
+     "7th (Lunch Break) | 12:50-13:35",
+     "free"
+    ],
+    [
+     "teacher",
+     "Claire Berger",
+     "Monday",
+     "8th | 13:40-14:25",
+     "free"
+    ],
+    [
+     "teacher",
+     "Claire Berger",
+     "Tuesday",
+     "8th | 13:40-14:25",
+     "free"
+    ],
+    [
+     "teacher",
+     "Claire Berger",
+     "Wednesday",
+     "4th | 10:35-11:20",
+     "free"
+    ],
+    [
+     "teacher",
+     "Claire Berger",
+     "Wednesday",
+     "5th | 11:20-12:05",
+     "free"
+    ],
+    [
+     "teacher",
+     "Claire Berger",
+     "Wednesday",
+     "8th | 13:40-14:25",
+     "free"
+    ],
+    [
+     "teacher",
+     "Claire Berger",
+     "Thursday",
+     "3rd | 09:45-10:30",
+     "free"
+    ],
+    [
+     "teacher",
+     "Claire Berger",
+     "Thursday",
+     "7th (Lunch Break) | 12:50-13:35",
+     "free"
+    ],
+    [
+     "teacher",
+     "Claire Berger",
+     "Thursday",
+     "8th | 13:40-14:25",
+     "free"
+    ],
+    [
+     "teacher",
+     "Claire Berger",
+     "Thursday",
+     "9th | 14:30-15:15",
+     "free"
+    ],
+    [
+     "teacher",
+     "Claire Berger",
+     "Friday",
+     "2nd | 08:45-09:30",
+     "free"
+    ],
+    [
+     "teacher",
+     "Claire Berger",
+     "Friday",
+     "3rd | 09:45-10:30",
+     "free"
+    ],
+    [
+     "teacher",
+     "Claire Berger",
+     "Friday",
+     "8th | 13:40-14:25",
+     "free"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Thursday",
+     "1st | 08:00-08:45",
+     "busy"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Thursday",
+     "2nd | 08:45-09:30",
+     "busy"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Friday",
+     "5th | 11:20-12:05",
+     "busy"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Monday",
+     "5th | 11:20-12:05",
+     "free"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Monday",
+     "7th (Lunch Break) | 12:50-13:35",
+     "free"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Monday",
+     "8th | 13:40-14:25",
+     "free"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Tuesday",
+     "1st | 08:00-08:45",
+     "free"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Tuesday",
+     "2nd | 08:45-09:30",
+     "free"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Tuesday",
+     "7th (Lunch Break) | 12:50-13:35",
+     "free"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Tuesday",
+     "8th | 13:40-14:25",
+     "free"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Tuesday",
+     "9th | 14:30-15:15",
+     "free"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Wednesday",
+     "1st | 08:00-08:45",
+     "free"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Wednesday",
+     "2nd | 08:45-09:30",
+     "free"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Wednesday",
+     "4th | 10:35-11:20",
+     "free"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Wednesday",
+     "5th | 11:20-12:05",
+     "free"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Wednesday",
+     "8th | 13:40-14:25",
+     "free"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Wednesday",
+     "9th | 14:30-15:15",
+     "free"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Thursday",
+     "3rd | 09:45-10:30",
+     "free"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Thursday",
+     "7th (Lunch Break) | 12:50-13:35",
+     "free"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Thursday",
+     "8th | 13:40-14:25",
+     "free"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Thursday",
+     "9th | 14:30-15:15",
+     "free"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Friday",
+     "2nd | 08:45-09:30",
+     "free"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Friday",
+     "3rd | 09:45-10:30",
+     "free"
+    ],
+    [
+     "teacher",
+     "Nestan Zholochieva",
+     "Friday",
+     "8th | 13:40-14:25",
+     "free"
+    ],
+    [
+     "class",
+     "Staff",
+     "Thursday",
+     "2nd | 08:45-09:30",
+     "busy"
+    ],
+    [
+     "class",
+     "Staff",
+     "Monday",
+     "7th (Lunch Break) | 12:50-13:35",
+     "free"
+    ],
+    [
+     "class",
+     "Staff",
+     "Monday",
+     "8th | 13:40-14:25",
+     "free"
+    ],
+    [
+     "class",
+     "Staff",
+     "Tuesday",
+     "7th (Lunch Break) | 12:50-13:35",
+     "free"
+    ],
+    [
+     "class",
+     "Staff",
+     "Tuesday",
+     "9th | 14:30-15:15",
+     "free"
+    ],
+    [
+     "class",
+     "Staff",
+     "Wednesday",
+     "5th | 11:20-12:05",
+     "free"
+    ],
+    [
+     "class",
+     "Staff",
+     "Wednesday",
+     "9th | 14:30-15:15",
+     "free"
+    ],
+    [
+     "class",
+     "Staff",
+     "Thursday",
+     "3rd | 09:45-10:30",
+     "free"
+    ],
+    [
+     "class",
+     "Staff",
+     "Friday",
+     "3rd | 09:45-10:30",
+     "free"
+    ],
+    [
+     "class",
+     "Staff",
+     "Friday",
+     "8th | 13:40-14:25",
+     "free"
+    ]
+   ]
   }
  ],
  "busy": [
@@ -1516,11 +1964,6 @@
    "Friday",
    "2nd | 08:45-09:30",
    "E-Centre 1"
-  ],
-  [
-   "Friday",
-   "2nd | 08:45-09:30",
-   "E-Centre 10"
   ],
   [
    "Friday",
@@ -1835,11 +2278,6 @@
   [
    "Friday",
    "3rd | 09:45-10:30",
-   "S1"
-  ],
-  [
-   "Friday",
-   "3rd | 09:45-10:30",
    "S2"
   ],
   [
@@ -2151,6 +2589,11 @@
    "Friday",
    "5th | 11:20-12:05",
    "E-Centre 5"
+  ],
+  [
+   "Friday",
+   "5th | 11:20-12:05",
+   "E-Centre 7"
   ],
   [
    "Friday",
@@ -2601,11 +3044,6 @@
    "Friday",
    "8th | 13:40-14:25",
    "Grade 5Y Room"
-  ],
-  [
-   "Friday",
-   "8th | 13:40-14:25",
-   "ICT Room"
   ],
   [
    "Friday",
@@ -3690,11 +4128,6 @@
   [
    "Monday",
    "5th | 11:20-12:05",
-   "E-Centre 5"
-  ],
-  [
-   "Monday",
-   "5th | 11:20-12:05",
    "E-Centre Terrace 1"
   ],
   [
@@ -3930,11 +4363,6 @@
   [
    "Monday",
    "7th (Lunch Break) | 12:50-13:35",
-   "E-Centre 10"
-  ],
-  [
-   "Monday",
-   "7th (Lunch Break) | 12:50-13:35",
    "E-Centre 2"
   ],
   [
@@ -4061,11 +4489,6 @@
    "Monday",
    "8th | 13:40-14:25",
    "E-Centre 1"
-  ],
-  [
-   "Monday",
-   "8th | 13:40-14:25",
-   "E-Centre 10"
   ],
   [
    "Monday",
@@ -4545,6 +4968,11 @@
   [
    "Thursday",
    "1st | 08:00-08:45",
+   "E-Centre Terrace 1"
+  ],
+  [
+   "Thursday",
+   "1st | 08:00-08:45",
    "Grade 0B Room"
   ],
   [
@@ -4736,6 +5164,11 @@
    "Thursday",
    "2nd | 08:45-09:30",
    "E-Centre 6"
+  ],
+  [
+   "Thursday",
+   "2nd | 08:45-09:30",
+   "E-Centre Terrace 1"
   ],
   [
    "Thursday",
@@ -5031,11 +5464,6 @@
    "Thursday",
    "3rd | 09:45-10:30",
    "T4"
-  ],
-  [
-   "Thursday",
-   "3rd | 09:45-10:30",
-   "T5"
   ],
   [
    "Thursday",
@@ -5560,11 +5988,6 @@
   [
    "Thursday",
    "7th (Lunch Break) | 12:50-13:35",
-   "E-Centre 7"
-  ],
-  [
-   "Thursday",
-   "7th (Lunch Break) | 12:50-13:35",
    "E-Centre Terrace 2"
   ],
   [
@@ -5676,11 +6099,6 @@
    "Thursday",
    "8th | 13:40-14:25",
    "CAC6"
-  ],
-  [
-   "Thursday",
-   "8th | 13:40-14:25",
-   "E-Centre 10"
   ],
   [
    "Thursday",
@@ -5876,11 +6294,6 @@
    "Thursday",
    "9th | 14:30-15:15",
    "E-Centre 1"
-  ],
-  [
-   "Thursday",
-   "9th | 14:30-15:15",
-   "E-Centre 10"
   ],
   [
    "Thursday",
@@ -6130,11 +6543,6 @@
   [
    "Tuesday",
    "1st | 08:00-08:45",
-   "E-Centre 5"
-  ],
-  [
-   "Tuesday",
-   "1st | 08:00-08:45",
    "E-Centre Terrace 1"
   ],
   [
@@ -6326,11 +6734,6 @@
    "Tuesday",
    "2nd | 08:45-09:30",
    "E-Centre 4"
-  ],
-  [
-   "Tuesday",
-   "2nd | 08:45-09:30",
-   "E-Centre 5"
   ],
   [
    "Tuesday",
@@ -7120,11 +7523,6 @@
   [
    "Tuesday",
    "7th (Lunch Break) | 12:50-13:35",
-   "E-Centre 5"
-  ],
-  [
-   "Tuesday",
-   "7th (Lunch Break) | 12:50-13:35",
    "E-Centre 7"
   ],
   [
@@ -7281,11 +7679,6 @@
    "Tuesday",
    "8th | 13:40-14:25",
    "E-Centre 4"
-  ],
-  [
-   "Tuesday",
-   "8th | 13:40-14:25",
-   "E-Centre 5"
   ],
   [
    "Tuesday",
@@ -7491,11 +7884,6 @@
    "Tuesday",
    "9th | 14:30-15:15",
    "E-Centre 3"
-  ],
-  [
-   "Tuesday",
-   "9th | 14:30-15:15",
-   "E-Centre 5"
   ],
   [
    "Tuesday",
@@ -7725,11 +8113,6 @@
   [
    "Wednesday",
    "1st | 08:00-08:45",
-   "E-Centre 5"
-  ],
-  [
-   "Wednesday",
-   "1st | 08:00-08:45",
    "E-Centre 6"
   ],
   [
@@ -7926,11 +8309,6 @@
    "Wednesday",
    "2nd | 08:45-09:30",
    "E-Centre 4"
-  ],
-  [
-   "Wednesday",
-   "2nd | 08:45-09:30",
-   "E-Centre 5"
   ],
   [
    "Wednesday",
@@ -8345,11 +8723,6 @@
   [
    "Wednesday",
    "4th | 10:35-11:20",
-   "E-Centre 5"
-  ],
-  [
-   "Wednesday",
-   "4th | 10:35-11:20",
    "E-Centre 6"
   ],
   [
@@ -8545,11 +8918,6 @@
   [
    "Wednesday",
    "5th | 11:20-12:05",
-   "E-Centre 1"
-  ],
-  [
-   "Wednesday",
-   "5th | 11:20-12:05",
    "E-Centre 10"
   ],
   [
@@ -8955,11 +9323,6 @@
   [
    "Wednesday",
    "8th | 13:40-14:25",
-   "E-Centre 5"
-  ],
-  [
-   "Wednesday",
-   "8th | 13:40-14:25",
    "E-Centre Terrace 1"
   ],
   [
@@ -9136,11 +9499,6 @@
    "Wednesday",
    "9th | 14:30-15:15",
    "E-Centre 4"
-  ],
-  [
-   "Wednesday",
-   "9th | 14:30-15:15",
-   "E-Centre 5"
   ],
   [
    "Wednesday",
