@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:03:22+00:00",
+ "updated": "2026-12-24T08:12:38+00:00",
  "warnings": [],
  "days": [
   "Monday",
@@ -161,7 +161,7 @@
   "Elvira Tonueva": "0.2 0.3 0.8 1.2 1.4 1.6 1.7 2.0 2.1 2.2 2.3 2.8 3.2 3.4 3.7 3.9 4.2 4.6 4.7 4.8",
   "Erkeaiym Karypbekova": "0.0 0.1 0.2 0.3 0.4 0.8 1.0 1.1 1.2 1.7 1.8 2.1 2.2 2.3 2.8 3.0 3.1 3.2 3.3 3.4 3.8 3.9 4.0 4.1 4.2 4.4 4.7 4.8",
   "Erkeaiym Zhekshenalieva": "0.2 0.3 0.6 0.8 1.0 1.1 1.2 1.6 1.7 2.1 2.2 2.5 2.6 2.9 3.3 3.6 3.7 3.8 3.9 4.6 4.8",
-  "Francois Spies": "0.0 0.1 0.7 0.8 1.3 1.4 1.6 1.7 2.1 2.7 2.8 2.9 3.0 3.1 3.3 3.4 4.2 4.3 4.6 4.8",
+  "Francois Spies": "0.0 0.1 0.7 0.8 1.3 1.4 1.6 1.7 2.1 2.6 2.7 2.8 2.9 3.0 3.1 3.3 3.4 3.6 4.2 4.3 4.6 4.8",
   "Geoffrey Were": "0.2 0.3 1.2 1.8 1.9 2.0 2.1 2.2 2.3 2.7 2.8 2.9 3.0 3.4 3.6 3.7 4.1",
   "Gulbara Akunova": "0.4 0.7 1.0 1.7 2.0 2.1 3.6",
   "Guldana Muratalieva": "0.0 0.1 0.2 0.4 0.5 1.0 1.1 1.2 1.3 1.5 1.6 1.7 2.0 2.1 2.2 2.3 2.5 2.7 3.0 3.1 3.2 3.3 3.4 3.9 4.0 4.1 4.2 4.3 4.7",
@@ -185,7 +185,7 @@
   "Matthew Vandewaal Valkanov": "0.0 0.1 0.3 0.4 0.6 0.7 0.8 1.0 1.1 1.2 1.3 1.7 2.1 2.2 2.3 2.4 2.9 3.0 3.1 3.6 3.7 3.8 4.0 4.2 4.3 4.4 4.6 4.7 4.8",
   "Meder Akhmetov": "2.3 2.4 2.7 2.8 2.9 3.3 3.4 3.6 3.7 3.8",
   "Meerim Moldokeeva": "0.1 0.2 0.4 0.6 1.1 1.2 1.4 1.6",
-  "Megan Bagdonas": "0.0 0.1 0.4 0.6 0.7 1.1 1.3 1.4 1.6 1.7 1.9 2.0 2.3 2.4 2.7 3.2 3.3 3.7 3.8 4.2 4.3 4.4 4.6 4.7",
+  "Megan Bagdonas": "0.0 0.1 0.4 0.6 0.7 1.1 1.3 1.4 1.6 1.7 1.9 2.0 2.3 2.4 2.6 2.7 3.2 3.3 3.6 3.7 3.8 4.2 4.3 4.4 4.6 4.7",
   "Moeeza Shuaib": "0.0 0.1 0.2 0.3 0.4 0.7 0.8 1.2 1.3 1.4 1.7 1.8 1.9 2.1 2.3 2.4 2.6 2.9 3.1 3.2 3.4 3.6 4.0 4.1 4.2 4.3 4.4 4.6",
   "Morgan Chadderton": "0.0 0.1 0.4 0.5 0.7 0.8 1.0 1.1 1.3 1.4 2.0 2.1 2.3 2.4 2.7 2.8 3.0 3.1 3.2 3.4 3.8 3.9 4.0 4.1 4.3 4.4 4.8",
   "Munara Korpotaeva": "0.2 0.8 1.9 2.1 2.2 2.6 2.7 2.8 2.9 3.4 4.2 4.7",
@@ -219,216 +219,6 @@
   "Zharkynai Ilebaeva": "0.0 0.1 0.3 0.4 0.5 0.7 0.8 0.9 1.0 1.1 1.3 1.4 2.0 2.1 2.3 2.4 2.7 2.8 3.0 3.1 3.2 3.4 3.8 3.9 4.0 4.1 4.3 4.4 4.8"
  },
  "changes": [
-  {
-   "at": "2026-11-09T07:29:34+00:00",
-   "total": 29,
-   "structure": false,
-   "items": [
-    [
-     "room",
-     "Breakout Space 1 Prim Libr",
-     "Monday",
-     "1st | 08:00-08:45",
-     "free"
-    ],
-    [
-     "room",
-     "Breakout Space 1 Prim Libr",
-     "Thursday",
-     "2nd | 08:45-09:30",
-     "free"
-    ],
-    [
-     "room",
-     "Breakout Space 1 Prim Libr",
-     "Friday",
-     "2nd | 08:45-09:30",
-     "free"
-    ],
-    [
-     "room",
-     "Breakout Space 4 G4 Rooms",
-     "Monday",
-     "2nd | 08:45-09:30",
-     "busy"
-    ],
-    [
-     "room",
-     "Breakout Space 4 G4 Rooms",
-     "Tuesday",
-     "2nd | 08:45-09:30",
-     "busy"
-    ],
-    [
-     "room",
-     "Breakout Space 4 G4 Rooms",
-     "Wednesday",
-     "2nd | 08:45-09:30",
-     "busy"
-    ],
-    [
-     "room",
-     "Breakout Space 4 G4 Rooms",
-     "Thursday",
-     "2nd | 08:45-09:30",
-     "busy"
-    ],
-    [
-     "room",
-     "Breakout Space 4 G4 Rooms",
-     "Friday",
-     "2nd | 08:45-09:30",
-     "busy"
-    ],
-    [
-     "room",
-     "DP Art Studio",
-     "Tuesday",
-     "3rd | 09:45-10:30",
-     "busy"
-    ],
-    [
-     "room",
-     "DP Art Studio",
-     "Thursday",
-     "5th | 11:20-12:05",
-     "busy"
-    ],
-    [
-     "room",
-     "E-Centre 12",
-     "",
-     "",
-     "new"
-    ],
-    [
-     "room",
-     "Grade 2Y Room",
-     "Wednesday",
-     "1st | 08:00-08:45",
-     "free"
-    ],
-    [
-     "teacher",
-     "Anjela Kozlovskaia",
-     "Monday",
-     "3rd | 09:45-10:30",
-     "busy"
-    ],
-    [
-     "teacher",
-     "Erkeaiym Karypbekova",
-     "Wednesday",
-     "1st | 08:00-08:45",
-     "free"
-    ],
-    [
-     "teacher",
-     "Guldana Muratalieva",
-     "Monday",
-     "2nd | 08:45-09:30",
-     "busy"
-    ],
-    [
-     "teacher",
-     "Guldana Muratalieva",
-     "Tuesday",
-     "2nd | 08:45-09:30",
-     "busy"
-    ],
-    [
-     "teacher",
-     "Guldana Muratalieva",
-     "Wednesday",
-     "2nd | 08:45-09:30",
-     "busy"
-    ],
-    [
-     "teacher",
-     "Guldana Muratalieva",
-     "Thursday",
-     "2nd | 08:45-09:30",
-     "busy"
-    ],
-    [
-     "teacher",
-     "Guldana Muratalieva",
-     "Friday",
-     "2nd | 08:45-09:30",
-     "busy"
-    ],
-    [
-     "teacher",
-     "Gulsana Niiazbek kyzy",
-     "Monday",
-     "1st | 08:00-08:45",
-     "free"
-    ],
-    [
-     "teacher",
-     "Gulsana Niiazbek kyzy",
-     "Thursday",
-     "2nd | 08:45-09:30",
-     "free"
-    ],
-    [
-     "teacher",
-     "Gulsana Niiazbek kyzy",
-     "Friday",
-     "2nd | 08:45-09:30",
-     "free"
-    ],
-    [
-     "teacher",
-     "Maria Van Eeden",
-     "Wednesday",
-     "1st | 08:00-08:45",
-     "free"
-    ],
-    [
-     "teacher",
-     "Moeeza Shuaib",
-     "Tuesday",
-     "3rd | 09:45-10:30",
-     "busy"
-    ],
-    [
-     "teacher",
-     "Moeeza Shuaib",
-     "Thursday",
-     "5th | 11:20-12:05",
-     "busy"
-    ],
-    [
-     "teacher",
-     "Tilek Niiazaliev",
-     "Monday",
-     "2nd | 08:45-09:30",
-     "busy"
-    ],
-    [
-     "teacher",
-     "Tilek Niiazaliev",
-     "Wednesday",
-     "1st | 08:00-08:45",
-     "busy"
-    ],
-    [
-     "teacher",
-     "Tilek Niiazaliev",
-     "Thursday",
-     "9th | 14:30-15:15",
-     "busy"
-    ],
-    [
-     "teacher",
-     "Tilek Niiazaliev",
-     "Friday",
-     "1st | 08:00-08:45",
-     "busy"
-    ]
-   ]
-  },
   {
    "at": "2026-11-12T06:02:45+00:00",
    "total": 2,
@@ -1756,6 +1546,41 @@
      "Friday",
      "2nd | 08:45-09:30",
      "free"
+    ]
+   ]
+  },
+  {
+   "at": "2026-12-24T08:12:38+00:00",
+   "total": 4,
+   "structure": false,
+   "items": [
+    [
+     "teacher",
+     "Francois Spies",
+     "Wednesday",
+     "7th (Lunch Break) | 12:50-13:35",
+     "busy"
+    ],
+    [
+     "teacher",
+     "Francois Spies",
+     "Thursday",
+     "7th (Lunch Break) | 12:50-13:35",
+     "busy"
+    ],
+    [
+     "teacher",
+     "Megan Bagdonas",
+     "Wednesday",
+     "7th (Lunch Break) | 12:50-13:35",
+     "busy"
+    ],
+    [
+     "teacher",
+     "Megan Bagdonas",
+     "Thursday",
+     "7th (Lunch Break) | 12:50-13:35",
+     "busy"
     ]
    ]
   }
